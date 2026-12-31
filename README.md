@@ -20,5 +20,4 @@ This is a simple ATM Simulator built using Python.
 ## Starting Balance
 5000
 
-## Purpose
-This project is created for Python Week 1 practice.
+
